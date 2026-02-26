@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黄蕴玉 - 个人简历</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --accent-color: #16a34a;
+            --text-color: #334155;
+            --light-text: #64748b;
+            --bg-color: #ffffff;
+            --page-bg: #f8fafc;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Heiti SC", "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--page-bg);
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: var(--bg-color);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            padding: 50px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        header {
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        .header-left h1 {
+            font-size: 2.4em;
+            color: var(--primary-color);
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .contact-info {
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .job-intention {
+            margin-top: 20px;
+            background-color: rgba(22, 163, 74, 0.08);
+            padding: 8px 16px;
+            border-radius: 6px;
+            color: var(--accent-color);
+            font-weight: 600;
+            display: inline-block;
+            font-size: 0.9rem;
+        }
+
+        section {
+            margin-bottom: 32px;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            color: var(--accent-color);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+        }
+
+        h2::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background-color: var(--border-color);
+        }
+
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+
+        .item-title {
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: var(--primary-color);
+        }
+
+        .item-subtitle {
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        .item-date {
+            font-size: 0.85rem;
+            color: var(--light-text);
+            font-weight: 500;
+        }
+
+        .item-content {
+            font-size: 0.92rem;
+            color: var(--text-color);
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 4px;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .skill-category {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .skill-name {
+            font-weight: 700;
+            color: var(--primary-color);
+            min-width: 80px;
+            font-size: 0.9rem;
+        }
+
+        .skill-values {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-tag {
+            background-color: #f1f5f9;
+            color: #475569;
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border: 1px solid var(--border-color);
+        }
+
+        @media print {
+            body { background-color: #fff; padding: 0; }
+            .container { box-shadow: none; border: none; padding: 0; width: 100%; max-width: 100%; margin: 0; }
+            .download-btn { display: none; }
+            a { text-decoration: none; color: inherit; }
+        }
+
+        .download-btn {
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background-color 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .download-btn:hover {
+            background-color: #15803d;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header class="header-content">
+        <div class="header-left">
+            <h1>黄蕴玉</h1>
+            <div class="contact-info">
+                <span>📱 19550211182</span>
+                <span>📧 hyyqx07261128@outlook.com</span>
+                <span>📍 杭州、北京、上海、深圳</span>
+                <span>🕒 暑期可全职实习</span>
+            </div>
+            <div class="job-intention">
+                求职意向：互联网运营 / 产品运营 / 用户运营 / 行业运营 / 市场 / 数据分析相关暑期实习
+            </div>
+        </div>
+        <button id="download-btn" class="download-btn" data-html2canvas-ignore="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+                <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+            </svg>
+            下载 PDF
+        </button>
+    </header>
+
+    <section>
+        <h2>个人总结</h2>
+        <div class="item-content">
+            <p>浙江大学金融学本硕背景，2025 年 9 月起金融硕士在读，985 院校科班出身，专业排名前 20%，本科保研本校，<strong>暑期无课业压力可全程全职实习</strong>，时间充裕；拥有互联网用户增长运营、开发者运营、金融行研、审计、银行同业多领域实习经历，兼具互联网运营思维与金融专业数据分析能力；熟练使用 Python、SQL、Stata 等工具处理海量数据，掌握 PR / 剪映视频剪辑、PPT/Excel 高阶办公技能，可独立完成内容制作、数据复盘、多场活动统筹；具备优秀的跨方沟通、多任务并行处理与抗压能力，能快速适配互联网 / 实体行业实习工作节奏，高效落地各类运营、执行、分析类工作。</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>教育经历</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">浙江大学 经济学院</span>
+                <span class="item-subtitle">金融硕士</span>
+                <span class="item-date">2025.09 - 至今 | 杭州</span>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li>本科保研本校，金融学专业硕士在读，核心研习金融数据分析、行业研究等方向课程；</li>
+                    <li>持续保持优秀学习状态，具备扎实的金融专业功底与研究分析能力，暑期可全身心投入实习工作。</li>
+                </ul>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">浙江大学 经济学院</span>
+                <span class="item-subtitle">金融学本科</span>
+                <span class="item-date">2021.09 - 2025.06 | 杭州</span>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li>总均绩 4.64，专业课程均绩 4.84，<strong>专业排名前 20%</strong>，以优异成绩保研本校金融硕士；</li>
+                    <li>连续三年获评<strong>学业优秀标兵</strong>，累计斩获校设三等奖学金、润泽奖学金、国家励志奖学金等多项校级 / 国家级荣誉；</li>
+                    <li>系统学习金融分析、数据建模、经济学原理、计量经济学等核心课程，搭建完整的数据分析与逻辑研究知识体系。</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>实习经历</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">字节跳动</span>
+                <span class="item-subtitle">开发者运营实习生</span>
+                <span class="item-date">2025.12 - 至今 | 杭州</span>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li>负责 TRAE 开发者社区口碑维护，搭建高效的用户沟通与反馈机制，及时响应开发者核心需求，持续提升社区粘性与平台美誉度；</li>
+                    <li>与 fellow 团队协作统筹线下社区活动全流程运营，<strong>单周同步推进 8-10 场线下活动</strong>，完成活动策划、落地执行、现场协调等工作，保障所有活动高效有序开展，积累丰富的多任务统筹经验；</li>
+                    <li>参与全国性市场营销项目筹备，主导全国联动 workshop 整体策划，统筹各区域资源对接与进度把控，规划全国 demo 展示与评比核心环节，锻炼跨区域协作与大型项目落地能力。</li>
+                </ul>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">群核科技信息技术有限公司（酷家乐）</span>
+                <span class="item-subtitle">美间小组 用户增长运营实习生</span>
+                <span class="item-date">2025.03 - 2025.07 | 杭州</span>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li><strong>数据运营分析</strong>：独立搜集、清洗并分析用户活跃度核心数据，挖掘用户行为规律与粘性影响因素，形成数据报告为运营策略优化提供精准支撑；</li>
+                    <li><strong>产品需求对接</strong>：整合全渠道用户需求与产品缺陷，建立标准化需求反馈台账，高效对接开发组推进产品迭代优化，切实提升产品用户体验；</li>
+                    <li><strong>内容与活动运营</strong>：针对不同客群特性，独立制作产品功能视频、撰写推文内容，完成多平台内容分发，配合推流活动日常申请与更新，助力产品用户增长；</li>
+                    <li>熟练运用剪映、PR 完成视频剪辑与制作，掌握互联网内容制作与流量运营基础逻辑。</li>
+                </ul>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">杭州弈宸私募基金管理有限公司</span>
+                <span class="item-subtitle">行业研究实习生</span>
+                <span class="item-date">2024.08 - 2024.11 | 杭州</span>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li>深耕半导体行业研究，独立制作各子行业发展拓扑图，梳理行业发展脉络、竞争格局与发展趋势，形成专业的研究观点与投资策略建议；</li>
+                    <li>研读海量行业研报与公开资料，提炼核心信息并搭建行业分析框架，挖掘行业核心投资指标，完成行业数据的搜集、整理与可视化分析；</li>
+                    <li>为投研团队提供精准的数据支撑与研究参考，锻炼扎实的行业研究、数据搜集分析与专业报告撰写能力。</li>
+                </ul>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">广发银行杭州分行</span>
+                <span class="item-subtitle">金融同业部实习生</span>
+                <span class="item-date">2024.07 - 2024.08 | 杭州</span>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li>负责日常汇率、金融交易信息的汇总与整理，建立标准化信息台账，保障数据的准确性、完整性与及时性；</li>
+                    <li>搜集并分析季度同业业务核心数据，运用 Excel 进行数据建模与可视化分析，形成专业的数据分析报告，为业务优化与决策提供依据；</li>
+                </ul>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">中汇会计师事务所 (特殊普通合伙)</span>
+                <span class="item-subtitle">审计二部实习生</span>
+                <span class="item-date">2024.03 - 2024.05 | 杭州</span>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li>参与浙商证券年末审计项目，负责审计底稿、TB 表的审核、制作与交叉检查，严格按照审计规范把控工作质量；</li>
+                    <li>独立编制财务报表附注，梳理财务数据勾稽关系，提升财务报告的透明度与规范性，保障审计项目顺利推进。</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>项目经历</h2>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">浙江大学经济学院 SRTP 项目</span>
+                <span class="item-subtitle">立项人</span>
+                <span class="item-date">2023.03 - 2024.05</span>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li>主导立项<strong>数字贸易规则推动出口贸易高质量发展 —— 基于全球价值链视角的研究</strong>，对接导师明确研究方向，拆解工作任务并制定标准化项目推进时间表；</li>
+                    <li>统筹团队开展文献研究、跨平台数据搜集与实证分析，协调解决项目推进中的核心问题，最终形成高质量研究论文，项目获评<strong>优秀</strong>评级。</li>
+                </ul>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">毕马威商赛</span>
+                <span class="item-subtitle">团队成员</span>
+                <span class="item-date">2022.10 - 2022.11</span>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li>参与商业案例深度分析与研讨，结合行业发展趋势提出差异化展示方向，拓展团队研究思路，为案例解决方案提供核心建议；</li>
+                    <li>负责团队成果的包装与完善，完成 PPT 制作、内容优化与展示设计，提升成果的专业性与说服力。</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>技能 / 证书及其他</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <span class="skill-name">数据分析</span>
+                <div class="skill-values">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">SQL</span>
+                    <span class="skill-tag">Stata/R</span>
+                    <span class="skill-tag">Excel</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <span class="skill-name">办公工具</span>
+                <div class="skill-values">
+                    <span class="skill-tag">Word</span>
+                    <span class="skill-tag">PowerPoint (高阶)</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <span class="skill-name">内容制作</span>
+                <div class="skill-values">
+                    <span class="skill-tag">PR</span>
+                    <span class="skill-tag">剪映 (视频剪辑/策划)</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <span class="skill-name">语言能力</span>
+                <div class="skill-values">
+                    <span class="skill-tag">大学英语六级 (564分)</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <span class="skill-name">通用能力</span>
+                <div class="skill-values">
+                    <span class="skill-tag">活动策划</span>
+                    <span class="skill-tag">用户分析</span>
+                    <span class="skill-tag">行业研究</span>
+                    <span class="skill-tag">跨方沟通</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script>
+    document.getElementById('download-btn').addEventListener('click', function() {
+        const element = document.querySelector('.container');
+        const opt = {
+            margin:       [0.3, 0.3],
+            filename:     '黄蕴玉_个人简历.pdf',
+            image:        { type: 'jpeg', quality: 0.98 },
+            html2canvas:  { scale: 2, useCORS: true },
+            jsPDF:        { unit: 'in', format: 'a4', orientation: 'portrait' }
+        };
+        html2pdf().set(opt).from(element).save();
+    });
+</script>
+
+</body>
+</html>
