@@ -203,6 +203,32 @@ nav {
     align-items: center;
 }
 
+.hero-photo-container {
+    position: relative;
+    width: 320px;
+    height: 320px;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-photo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid rgba(255, 255, 255, 0.8);
+    box-shadow: var(--shadow-lg);
+    z-index: 2;
+    transition: var(--transition);
+}
+
+.hero-photo:hover {
+    transform: scale(1.02);
+    border-color: #fff;
+}
+
 .blob {
     position: absolute;
     width: 400px;
